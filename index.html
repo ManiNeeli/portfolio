@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Neeli Maniraj — Full-Stack Developer</title>
+<meta name="description" content="Portfolio of Neeli Maniraj, B.Tech IT student and full-stack developer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="wrap">
+
+  <!-- ============ NAV ============ -->
+  <header class="nav">
+    <a href="#top" class="logo">Neeli Maniraj</a>
+    <nav class="nav__links">
+      <a href="#projects" class="pill">PROJECTS</a>
+      <a href="#skills">SKILLS</a>
+      <a href="#achievements">ACHIEVEMENTS</a>
+      <a href="#contact">CONTACT</a>
+    </nav>
+    <a href="tel:+919398348417" class="nav__phone">
+      +91 93983 48417
+      <span class="nav__phone-icon">
+        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+        </svg>
+      </span>
+    </a>
+    <button class="nav__burger" id="burger" aria-label="Toggle menu" aria-expanded="false">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M4 7h16M4 12h16M4 17h16"/>
+      </svg>
+    </button>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top">
+    <div class="hero__text">
+      <h1 class="hero__title">Hey There,<br>I'm Maniraj</h1>
+      <a href="mailto:neelimaniraj2006@gmail.com" class="hero__email">neelimaniraj2006@gmail.com</a>
+
+      <div class="hero__stat">
+        <span class="hero__stat-num">8.2</span>
+        <span class="hero__stat-label">CGPA<br>CURRENTLY</span>
+      </div>
+    </div>
+
+    <div class="hero__figure">
+      <img class="hero__stroke" src="brush_stroke.png" alt="Teal brush stroke" aria-hidden="true">
+
+      <div class="hero__avatar-container">
+        <div class="hero__photo" id="avatarWrap">
+          <img id="avatarImg" src="avatar.png" alt="Photo of Neeli Maniraj">
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__side">
+      <p class="hero__tagline">I build clean, full-stack products —
+        and I genuinely enjoy the process.</p>
+
+      <div class="badge">
+        <div class="badge__circle">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6">
+            <path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"/>
+          </svg>
+        </div>
+        <p class="badge__text">VARDHAMAN COLLEGE<br>OF ENGINEERING<br>B.TECH IT · CLASS OF 2028</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHAT I BUILD ============ -->
+  <section class="panel" id="skills">
+    <div class="panel__left">
+      <div class="row">
+        <span class="row__icon row__icon--teal">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 17V7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v10"/><path d="M2 17h20l-1.5 3h-17z"/></svg>
+        </span>
+        <span>
+          <strong>Full-Stack Development</strong>
+          <em>React.js · Node.js · Next.js · Firebase</em>
+        </span>
+      </div>
+      <div class="row">
+        <span class="row__icon row__icon--amber">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M9 9h6v6H9z"/></svg>
+        </span>
+        <span>
+          <strong>DSA &amp; Problem Solving</strong>
+          <em>Java · C · C++ · OOPs</em>
+        </span>
+      </div>
+      <div class="row">
+        <span class="row__icon row__icon--rust">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 14l4-4 3 3 5-6"/></svg>
+        </span>
+        <span>
+          <strong>Databases &amp; Tools</strong>
+          <em>MySQL · Oracle SQL · Firebase Firestore · Git</em>
+        </span>
+      </div>
+    </div>
+
+    <div class="panel__right">
+      <h2 class="panel__title">What do I build?</h2>
+      <p class="panel__body">
+        I like turning ideas into working products — React, Node, and Next.js on the surface,
+        clean OOP and Data Structures underneath, backed by SQL and Firebase for data. I'm also
+        comfortable using AI-assisted development (vibecoding) with tools like Claude and Cursor
+        to prototype and ship faster.
+      </p>
+      <div class="stats">
+        <div class="stat">
+          <span class="stat__num">2</span>
+          <span class="stat__label">Live Projects</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num">2</span>
+          <span class="stat__label">Certifications</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EDUCATION / JOURNEY ============ -->
+  <section class="section">
+    <h2 class="section__title">My Education Journey</h2>
+
+    <div class="timeline">
+      <div class="tl-item">
+        <span class="tl-dot tl-dot--teal"></span>
+        <div class="tl-meta">
+          <span class="tl-place">Vardhaman College of Engineering, Hyderabad</span>
+          <span class="tl-date">2024 — Expected 2028</span>
+        </div>
+        <div class="tl-content">
+          <h3>B.Tech, Information Technology</h3>
+          <p>Currently pursuing my degree with a CGPA of 8.2, focused on full-stack
+            development and computer science fundamentals.</p>
+        </div>
+      </div>
+
+      <div class="tl-item">
+        <span class="tl-dot tl-dot--rust"></span>
+        <div class="tl-meta">
+          <span class="tl-place">NSR Impulse Junior College, Pragathi Nagar</span>
+          <span class="tl-date">Jun 2022 — May 2024</span>
+        </div>
+        <div class="tl-content">
+          <h3>Class 12</h3>
+          <p>Completed higher secondary education scoring 85.0%, building the
+            groundwork for an engineering degree.</p>
+        </div>
+      </div>
+
+      <div class="tl-item">
+        <span class="tl-dot tl-dot--amber"></span>
+        <div class="tl-meta">
+          <span class="tl-place">Team Training Initiative</span>
+          <span class="tl-date">Extra-curricular</span>
+        </div>
+        <div class="tl-content">
+          <h3>Team Lead</h3>
+          <p>Managed a team, facilitated collaboration, and ensured achievement of
+            shared training objectives.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section class="section section--tint" id="projects">
+    <div class="section__head">
+      <h2 class="section__title">My Latest Work</h2>
+      <p class="section__sub">Two products, built end to end.</p>
+    </div>
+
+    <div class="works">
+      <article class="work work--amber">
+        <div class="work__tag">Academic Project</div>
+        <h3>TourPlz</h3>
+        <p class="work__sub">Personalized Sustainable Tourism Platform</p>
+        <ul>
+          <li>Real-time itinerary generation from preferences and geographic constraints via Firebase</li>
+          <li>Smart Insights engine for eco-friendly attractions, local cuisine, and hidden gems</li>
+          <li>Modular booking for hotels, dining, and flights with instant price estimation</li>
+        </ul>
+        <div class="work__stack">
+          <span>Firebase</span><span>JavaScript</span><span>HTML</span><span>CSS</span>
+        </div>
+        <div class="work__links">
+          <a href="https://github.com/ManiNeeli/TourPlz" target="_blank">Code →</a><a href="https://drive.google.com/file/d/1ndpJjAc98-O-UTgrPvqL0tFsERQslhFj/view?usp=drivesdk" target="_blank">Live →</a>
+        </div>
+      </article>
+
+      <article class="work work--teal">
+        <div class="work__tag">Team Project</div>
+        <h3>YatraSaarthi</h3>
+        <p class="work__sub">AI-Powered Smart Travel Booking Assistant</p>
+        <ul>
+          <li>AI travel assistant built with AI Studio for voice- and chat-based trip planning</li>
+          <li>WhatsApp integration and offline planning for low-network booking</li>
+          <li>Dynamic booking across flight, train, bus and car with co-traveler support</li>
+        </ul>
+        <div class="work__stack">
+          <span>React.js</span><span>Tailwind CSS</span><span>JavaScript</span>
+        </div>
+        <div class="work__links">
+          <a href="https://github.com/ManiNeeli/Yaatrasaarthi" target="_blank">Code →</a><a href="https://drive.google.com/file/d/1bGPJPoPsdH0Dtf_Uw_a2PTHFFwpw9Hok/view?usp=drivesdk" target="_blank">Live →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ ACHIEVEMENTS ============ -->
+  <section class="section" id="achievements">
+    <div class="section__head">
+      <h2 class="section__title">Certifications</h2>
+      <p class="section__sub">A few credentials worth mentioning.</p>
+    </div>
+
+    <div class="creds">
+      <div class="cred">
+        <span class="cred__icon cred__icon--teal">✓</span>
+        <p class="cred__text">Database Management Systems (RDBMS) &amp; Microsoft Fabric SQL</p>
+        <span class="cred__issuer">Udemy</span>
+      </div>
+      <div class="cred">
+        <span class="cred__icon cred__icon--amber">✓</span>
+        <p class="cred__text">Programming using Java</p>
+        <span class="cred__issuer">Infosys Springboard</span>
+      </div>
+    </div>
+  </section>
+  <!-- ============ FOOTER CTA ============ -->
+  <footer class="footer" id="contact">
+    <div class="footer__cta">
+      <h2>Let's build something<br>great together.</h2>
+      <a href="mailto:neelimaniraj2006@gmail.com" class="footer__hi">Start by <span>saying hi</span> →</a>
+    </div>
+
+    <div class="footer__grid">
+      <div class="footer__col">
+        <span class="logo logo--footer">Maniraj</span>
+        <a class="footer__resume" href="ManiRaj_Resume.pdf" download>⭳ Download résumé</a>
+      </div>
+      <div class="footer__col">
+        <span class="footer__label">Information</span>
+        <a href="tel:+919398348417">+91 93983 48417</a>
+        <a href="mailto:neelimaniraj2006@gmail.com">neelimaniraj2006@gmail.com</a>
+        <span>Hyderabad, Telangana, India</span>
+      </div>
+      <div class="footer__col">
+        <span class="footer__label">Elsewhere</span>
+        <a href="https://www.linkedin.com/in/manirajneeli/">LinkedIn</a>
+        <a href="https://github.com/ManiNeeli">GitHub</a>
+        <a href="https://leetcode.com/u/mani2207/">LeetCode</a>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <span>© <span id="year"></span> Neeli Maniraj. All rights reserved.</span>
+      <span>Updated the LinkedIn / GitHub / LeetCode links with your real URLs.</span>
+    </div>
+  </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
