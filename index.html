@@ -185,45 +185,65 @@
     </div>
   </section>
 
-  <!-- ============ PROJECTS ============ -->
+   <!-- ============ PROJECTS ============ -->
   <section class="section section--tint" id="projects">
     <div class="section__head">
       <h2 class="section__title">My Latest Work</h2>
-      <p class="section__sub">Two products, built end to end.</p>
+      <p class="section__sub">Three products, built end to end.</p>
     </div>
 
     <div class="works">
+      <article class="work work--teal">
+        <div class="work__tag">Team Project</div>
+        <h3>YatraSaarthi</h3>
+        <p class="work__sub">AI-Powered Voice-First Travel Assistant</p>
+        <ul>
+          <li>Voice-first, multilingual travel assistant integrating 3 Gemini-powered service functions — booking extraction, text-to-speech, scam-link detection — to replace multi-step booking forms</li>
+          <li>AI voice-input processing via Web Speech API + Gemini structured JSON-schema output, parsing travel requests across English, Hindi, and Telugu in a single pass</li>
+          <li>4 reusable React components (booking form, voice interaction, passenger selector, calendar picker) powering bus, train, flight, and shared-car bookings</li>
+          <li>Real-time AI scam/phishing link checker that verifies booking URLs before payment</li>
+        </ul>
+        <div class="work__stack">
+          <span>React.js</span><span>TypeScript</span><span>Gemini API</span>
+        </div>
+        <div class="work__links">
+          <a href="https://github.com/ManiNeeli/Yaatrasaarthi" target="_blank">Code →</a><a href="https://drive.google.com/file/d/1bGPJPoPsdH0Dtf_Uw_a2PTHFFwpw9Hok/view?usp=drivesdk" target="_blank">Live →</a>
+        </div>
+      </article>
+
       <article class="work work--amber">
         <div class="work__tag">Academic Project</div>
         <h3>TourPlz</h3>
-        <p class="work__sub">Personalized Sustainable Tourism Platform</p>
+        <p class="work__sub">AI-Powered Travel Planning Platform</p>
         <ul>
-          <li>AI trip planner: generates 4-5 day-by-day itineraries from start point, interests, days, and travel radius</li>
-          <li>Gemini-powered destination pages (summary, nearby places, local food)</li>
-          <li>AI cost estimation for flights, hotels, food, transport — all behind Firebase auth</li>
+          <li>AI travel planning platform across 14 application routes, generating personalized day-by-day itineraries</li>
+          <li>3 Genkit-driven Gemini AI flows (trip planning, destination info, cost estimation) converting location, duration, and interests into structured, day-wise plans</li>
+          <li>Zod-schema validation across all AI flows for consistent, type-safe destinations, activities, and cost estimates</li>
+          <li>38 reusable React/Radix UI components for destination discovery, flights, hotels, restaurants, and transportation — secured behind Firebase Authentication with per-user persistence</li>
         </ul>
         <div class="work__stack">
-          <span>Firebase</span><span>JavaScript</span><span>HTML</span><span>CSS</span>
+          <span>Next.js</span><span>TypeScript</span><span>Genkit</span><span>Firebase</span>
         </div>
         <div class="work__links">
           <a href="https://github.com/ManiNeeli/TourPlz" target="_blank">Code →</a><a href="https://drive.google.com/file/d/1ndpJjAc98-O-UTgrPvqL0tFsERQslhFj/view?usp=drivesdk" target="_blank">Live →</a>
         </div>
       </article>
 
-      <article class="work work--teal">
-        <div class="work__tag">Team Project</div>
-        <h3>YatraSaarthi</h3>
-        <p class="work__sub">AI-Powered Smart Travel Booking Assistant</p>
+      <article class="work work--rust">
+        <div class="work__tag">Full-Stack Project</div>
+        <h3>Employee Management &amp; Payroll System</h3>
+        <p class="work__sub">Full-Stack MERN Application</p>
         <ul>
-          <li>Voice assistant extracts trip details from speech (English/Hindi/Telugu)</li>
-          <li>WhatsApp booking bot + Gemini scam-link checker</li>
-          <li>Multi-modal booking (train/bus/share-car) with seat selection, family profiles, kiosk mode</li>
+          <li>28 RESTful API endpoints across 6 modules backed by 10 Mongoose data models</li>
+          <li>JWT-based authentication and role-based access control across 14 role-specific screens for Admin, HR, and Employee dashboards</li>
+          <li>Automated attendance and leave workflows with check-in/check-out tracking, real-time working-hour calculation, and HR approval pipelines feeding into payroll</li>
+          <li>Payroll engine processing working days, PF, ESI, professional tax, and TDS across configurable old/new tax-regime slabs, with downloadable PDF payslips via jsPDF and an admin audit-log module</li>
         </ul>
         <div class="work__stack">
-          <span>React.js</span><span>Tailwind CSS</span><span>JavaScript</span>
+          <span>React.js</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span>
         </div>
         <div class="work__links">
-          <a href="https://github.com/ManiNeeli/Yaatrasaarthi" target="_blank">Code →</a><a href="https://drive.google.com/file/d/1bGPJPoPsdH0Dtf_Uw_a2PTHFFwpw9Hok/view?usp=drivesdk" target="_blank">Live →</a>
+          <a href="#" target="_blank">Code →</a><a href="#" target="_blank">Live →</a>
         </div>
       </article>
     </div>

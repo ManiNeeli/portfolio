@@ -202,11 +202,12 @@ button{ font:inherit; cursor:pointer; background:none; border:none; }
 .work:hover{ transform: translateY(-6px); box-shadow: 0 24px 44px -20px rgba(22,35,46,.3); }
 .work--amber{ background: linear-gradient(160deg, #F4C877, var(--amber)); }
 .work--teal{ background: linear-gradient(160deg, #5A9A8D, var(--teal)); color: var(--white); }
+.work--rust{ background: linear-gradient(160deg, #E8895F, var(--rust)); color: var(--white); }
 .work__tag{
   display:inline-block; font-size:.7rem; font-weight:700; letter-spacing:.06em;
   background: rgba(255,255,255,.55); padding: 5px 12px; border-radius:999px; margin-bottom:16px;
 }
-.work--teal .work__tag{ background: rgba(255,255,255,.22); }
+.work--teal .work__tag, .work--rust .work__tag{ background: rgba(255,255,255,.22); }
 .work h3{ font-size:1.5rem; font-weight:800; margin-bottom:4px; }
 .work__sub{ font-size:.88rem; opacity:.85; margin-bottom:18px; }
 .work ul{ display:grid; gap:10px; margin-bottom:22px; }
@@ -217,7 +218,7 @@ button{ font:inherit; cursor:pointer; background:none; border:none; }
   font-size:.72rem; font-weight:600; background: rgba(255,255,255,.5);
   padding:5px 10px; border-radius:999px;
 }
-.work--teal .work__stack span{ background: rgba(255,255,255,.2); }
+.work--teal .work__stack span, .work--rust .work__stack span{ background: rgba(255,255,255,.2); }
 .work__links{ display:flex; gap:18px; font-weight:700; font-size:.85rem; }
 
 /* ==========================================================
