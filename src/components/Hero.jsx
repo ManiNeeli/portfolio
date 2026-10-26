@@ -33,6 +33,7 @@ export default function Hero() {
           <div className="actions">
             <a className="btn" href="#projects">View projects <span aria-hidden="true">↓</span></a>
             <a className="btn alt" href="#contact">Get in touch</a>
+            <a className="btn alt" href={profile.resume} download="ManiRaj_Resume.pdf" target="_blank" rel="noopener noreferrer">Resume <span aria-hidden="true">↓</span></a>
           </div>
           <div className="quick">
             <a className="u" href={profile.github}>GitHub</a>

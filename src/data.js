@@ -9,6 +9,7 @@ export const profile = {
   github: 'https://github.com/ManiNeeli',
   leetcode: 'https://leetcode.com/u/mani2207/',
   linkedin: 'https://www.linkedin.com/in/manirajneeli/',
+  resume: '/ManiRaj_Resume.pdf',
 };
 
 export const nav = [

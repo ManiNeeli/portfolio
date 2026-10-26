@@ -32,6 +32,7 @@ export default function App() {
       </main>
       <footer className="foot wrap mono">
         <span>{profile.name} · Aspiring software developer</span>
+        <a href={profile.resume} download="ManiRaj_Resume.pdf" target="_blank" rel="noopener noreferrer" style={{ color: 'inherit', textDecoration: 'underline' }}>Download Résumé</a>
         <span>Hyderabad, India</span>
       </footer>
     </>
