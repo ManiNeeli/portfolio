@@ -3,21 +3,151 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Neeli Maniraj | Aspiring SDE and Full-Stack Developer</title>
-<meta name="description" content="Undergraduate aspiring SDE and full-stack developer. Projects with React, Next.js, Node.js, MongoDB and the Gemini API. B.Tech IT, Hyderabad.">
-<meta name="author" content="Neeli Maniraj">
-<meta name="theme-color" content="#F4F9F6">
-<meta name="color-scheme" content="light">
+<title>Neeli Maniraj | Software Developer</title>
+<meta name="description" content="Neeli Maniraj, B.Tech IT student in Hyderabad. Full-stack projects with React, Node.js, MongoDB and the Gemini API. Looking for an entry-level SDE or full-stack role.">
+<meta property="og:title" content="Neeli Maniraj | Software Developer">
+<meta property="og:description" content="Main project: AI Bug Tracker. Plus PowerBlind+, a Payroll System and YatraSaarthi.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Neeli Maniraj | Aspiring SDE and Full-Stack Developer">
-<meta property="og:description" content="Three full-stack projects with React, Next.js, Node.js, MongoDB and the Gemini API.">
 <meta property="og:url" content="https://manirajneeli.vercel.app/">
-<meta name="twitter:card" content="summary">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<script>document.documentElement.classList.add('js');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Figtree:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap">
 </head>
 <body>
-<div id="root"></div>
-<script type="module" src="/src/main.jsx"></script>
+<div class="blobs" aria-hidden="true"><i></i><i></i><i></i></div>
+<nav class="rail" aria-label="Page sections" id="rail"></nav>
+<div class="wrap">
+  <header class="hdr">
+    <a class="logo" href="#hello" aria-label="Back to top">M</a>
+    <span class="route-pill" aria-live="polite"><i class="dot"></i><span id="routeTxt"><b>GET</b> /hello</span></span>
+    <nav aria-label="Main">
+      <a href="#about">About</a><a href="#projects">Projects</a><a href="#learning">Learning</a><a href="#stack">Stack</a><a href="#contact">Contact</a><a class="resume" href="Neeli_Maniraj_Resume.pdf" download="Neeli_Maniraj_Resume.pdf" data-cur="download">Resume</a>
+    </nav>
+    <button class="theme" id="theme" type="button" aria-label="Switch light or dark theme">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="hello" data-route="GET /hello">
+      <div class="eyebrow"><span class="tag">200 OK</span><span>Hyderabad, India</span><span>B.Tech IT, graduating May 2028</span><span class="open"><i></i>Open to entry-level SDE and full-stack roles</span></div>
+      <h1 class="name" id="name" aria-label="Neeli Maniraj"></h1>
+      <div class="hero-grid">
+        <div>
+          <p class="role">Aspiring software developer who builds full-stack apps with React, Node.js and MongoDB.</p>
+          <p class="lede">I learn by building. My main project is an AI bug tracker, and I have made three more that use login, databases, tests and AI. I am looking for an entry-level SDE or full-stack developer job.</p>
+          <div class="cta">
+            <a class="btn solid mag" href="#projects">See my main project <span aria-hidden="true">&darr;</span></a>
+            <button class="btn mag" type="button" id="copyHero">Copy email</button>
+            <a class="btn mag" href="Neeli_Maniraj_Resume.pdf" download="Neeli_Maniraj_Resume.pdf" data-cur="download">Download resume <span aria-hidden="true">&darr;</span></a>
+          </div>
+        </div>
+        <figure class="console" style="margin:0">
+          <div class="console-bar"><i></i><i></i><i></i><span id="consoleTitle">example request</span></div>
+          <pre id="term" aria-label="Animated example of one of my API requests"></pre>
+          <div class="console-note">Illustrative example of how my apps respond. Not real data.</div>
+        </figure>
+      </div>
+      <dl class="stats">
+        <div><dd data-count="4">4</dd><dt>Projects built</dt></div>
+        <div><dd data-count="70">70</dd><dt>API endpoints</dt></div>
+        <div><dd data-count="147">147</dd><dt>Automated tests</dt></div>
+        <div><dd data-count="1.8" data-dec="1" data-suf=" M">1.8 M</dd><dt>Meter readings used</dt></div>
+      </dl>
+    </section>
+
+    <section id="about" data-route="GET /about">
+      <div data-rv><span class="route"><b>GET</b> /about <span class="st">200</span></span>
+      <h2>Hi, I'm Neeli Maniraj.</h2></div>
+      <div class="me">
+        <div class="me-text" data-rv>
+          <p>I'm a B.Tech Information Technology student at Vardhaman College of Engineering in Hyderabad, graduating in May 2028. I want to start my career as a software developer.</p>
+          <p>I learn by building. I started with C, C++ and Java, then moved into full-stack web development with React, Node.js, Express and MongoDB. My four projects cover login and permissions, databases, automated tests and using AI inside an app.</p>
+          <p>I also use AI tools such as Claude and Cursor while learning and building, and I practise data structures and algorithms in Java on LeetCode.</p>
+          <p>I am looking for an entry-level SDE or full-stack developer role where I can keep learning from an engineering team.</p>
+        </div>
+        <div class="card" data-rv>
+          <h3>Quick facts</h3>
+          <dl class="facts">
+            <div><dt>Based in</dt><dd>Hyderabad, Telangana, India</dd></div>
+            <div><dt>Graduating</dt><dd>May 2028, B.Tech IT</dd></div>
+            <div><dt>Learning</dt><dd>Full-stack web development and data structures in Java</dd></div>
+            <div><dt>Main project</dt><dd>AI Bug Tracker (React, Node.js, MongoDB, Gemini)</dd></div>
+            <div><dt>Looking for</dt><dd>An entry-level SDE or full-stack developer job</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" data-route="GET /projects">
+      <div data-rv><span class="route"><b>GET</b> /projects <span class="st">200</span></span>
+      <h2>My main project, then three more.</h2>
+      <p class="sec-sub">The AI Bug Tracker is my main project, and you can try a simulation of it below. Each project shows what the app does and how a request moves through it.</p></div>
+      <div id="feature"></div>
+      <div class="cards" id="cards"></div>
+    </section>
+
+    <section id="learning" data-route="GET /learning">
+      <div data-rv><span class="route"><b>GET</b> /learning <span class="st">200</span></span>
+      <h2>What these projects taught me.</h2></div>
+      <ul class="learn" id="learn"></ul>
+    </section>
+
+    <section id="stack" data-route="GET /stack">
+      <div data-rv><span class="route"><b>GET</b> /stack <span class="st">200</span></span>
+      <h2>The layers I work in.</h2>
+      <p class="sec-sub">A request goes from the screen down to the data and back. These are the tools I have used at each layer.</p></div>
+      <div class="layers" id="layers"></div>
+      <div class="groups" id="groups"></div>
+    </section>
+
+    <section id="education" data-route="GET /education">
+      <div data-rv><span class="route"><b>GET</b> /education <span class="st">200</span></span>
+      <h2>School, courses and practice.</h2></div>
+      <div class="about">
+        <div class="card" data-rv>
+          <h3>Education</h3>
+          <ul class="tl">
+            <li><b>B.Tech, Information Technology</b><small>Expected May 2028</small><p>Vardhaman College of Engineering, Hyderabad. CGPA 7.9 / 10.</p></li>
+            <li><b>Class XII</b><small>2024</small><p>NSR Impulse Junior College. 85%.</p></li>
+          </ul>
+        </div>
+        <div style="display:grid;gap:1.2rem;align-content:start">
+          <div class="card" data-rv>
+            <h3>Certifications</h3>
+            <ul class="tl" id="certs"></ul>
+          </div>
+          <div class="card" data-rv>
+            <h3>Data structures practice (Java, LeetCode)</h3>
+            <div class="chips" id="dsa"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" data-route="POST /contact">
+      <div class="hello" data-rv>
+        <span class="route" style="border-color:currentColor"><b style="color:var(--a3)">POST</b> /contact</span>
+        <h2 style="margin-top:1rem">Let's build something.</h2>
+        <p>If you have an internship, an entry-level role or a small project, send me an email. I usually reply within a day or two.</p>
+        <div class="mail">
+          <code id="email">neelimaniraj2006@gmail.com</code>
+          <button class="btn solid mag" type="button" id="copyMail">Copy email</button>
+        </div>
+        <div class="cta">
+          <a class="btn mag" href="Neeli_Maniraj_Resume.pdf" download="Neeli_Maniraj_Resume.pdf" data-cur="download">Resume (PDF)</a>
+          <a class="btn mag" href="https://github.com/ManiNeeli" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn mag" href="https://www.linkedin.com/in/manirajneeli/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn mag" href="https://leetcode.com/u/mani2207/" target="_blank" rel="noopener">LeetCode</a>
+        </div>
+        <p class="resp" id="resp" role="status"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer><span>Neeli Maniraj, Hyderabad</span><span>Written by hand in HTML, CSS and JavaScript</span></footer>
+</div>
+<script type="module" src="/src/main.js"></script>
 </body>
 </html>

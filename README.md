@@ -1,48 +1,23 @@
-# Neeli Maniraj: portfolio (React + Vite)
+# Neeli Maniraj: portfolio (Vite, plain JavaScript)
 
-React 18 and Vite. No other runtime dependencies.
-
-## Run it
 ```
 npm install
-npm run dev        # live preview at http://localhost:5173
-npm run build      # makes the dist/ folder to upload
-npm run preview    # serve dist/ locally to check the build
+npm run dev       # http://localhost:5173
+npm run build     # makes dist/ to upload
+npm run preview   # check the build locally
 ```
-Needs Node.js 18 or newer (https://nodejs.org).
+Needs Node.js 18 or newer. Deploy: push to GitHub and import on vercel.com (it detects Vite), or drag `dist` onto https://app.netlify.com/drop.
 
-Fonts (Unbounded, Hanken Grotesk, IBM Plex Mono, Noto Sans) are bundled with the site, so it works offline and makes no Google Fonts request.
+## Where to edit
+- `index.html`: page text, name, About, contact details, links, meta tags (set `og:url` to your real address).
+- `src/main.js`: project data (`projects` array near the top), learning rows, stack, certificates, and the bug-tracker simulation.
+- `src/styles.css`: colours and fonts are the tokens at the top (`:root`), with a dark-theme block below.
 
-## Deploy for free
-- **Vercel:** push this folder to GitHub, import it on vercel.com. Vercel detects Vite by itself.
-- **Netlify:** build command `npm run build`, publish folder `dist`. Or run the build and drag `dist` onto https://app.netlify.com/drop.
-- **GitHub Pages:** run the build and publish the contents of `dist`.
+## Check before you deploy
+1. The AI Bug Tracker repo link in `src/main.js` (`https://github.com/ManiNeeli/bug-tracker`) was a guess. Fix it if your repo has another name.
+2. Read the "What I learned" lines and the About text. Remove anything you would not say in an interview.
+3. The project demos (console, bug simulation, YatraSaarthi voice example) are illustrations, not live AI. The page says so.
+4. Fonts load from Google Fonts. Everything else is bundled.
 
-## Before you deploy
-1. **Contact form:** a static site cannot send email by itself. Make a free form at https://formspree.io (or https://web3forms.com) and paste its URL into `src/config.js`. Until then, the form shows the message as a draft to copy.
-2. **Link preview address:** in `index.html`, set `og:url` to your real site address.
-3. **Phone number:** it is only in the printed version (the `print-only` line in `src/components/Contact.jsx`). Change or remove it there.
-4. **Project text:** read the "What I learned" lines in `src/data.js` and edit anything you would not say in an interview.
-
-## Where to edit things
-```
-src/data.js                 all text, numbers, links and projects
-                            (profile.display = the big name in the hero, profile.first = small line above it)
-src/config.js               contact form address
-src/styles.css              colours (top :root block) and layout
-src/hooks.jsx               scroll reveal, 3D tilt, number count-up, scroll spy
-src/components/Hero.jsx     name, intro, stack-layers panel, numbers strip
-src/components/Projects.jsx project cards, tech filter, animated flows, voice demo
-src/components/Sections.jsx learning, stack, DSA, education, about
-src/components/Contact.jsx  contact details and form
-```
-To add a project, add one object to `projects` in `src/data.js`. The card, the filter chips and the flow diagram are generated from it.
-
-## What is interactive
-- Tilt toward mouse or finger on the hero panel, project cards, form and About facts.
-- Extruded 3D name that leans with the pointer.
-- Tech filter: tap a tool in the Stack section, or a chip above the projects, to dim projects that do not use it.
-- Architecture boxes light up in order each time a project card scrolls into view (Replay button).
-- YatraSaarthi voice-to-booking demo (English, Hindi, Telugu). It is an illustrative example, not live AI.
-- Nav highlights the section you are reading.
-- All motion turns off for visitors with "reduce motion" on, and for printing.
+## Resume
+The downloadable PDF is `public/Neeli_Maniraj_Resume.pdf`. To update it, replace that file and keep the same name. The buttons in the header, top section and contact section all point to it.
